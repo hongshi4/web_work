@@ -1,0 +1,17 @@
+{
+  "name": "dafuweng-loan-crm-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "frontend/pc",
+    "frontend/mobile"
+  ],
+  "scripts": {
+    "install:frontend": "npm install --workspaces",
+    "dev:pc": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\dev-pc.ps1",
+    "dev:mobile": "npm --workspace frontend/mobile run dev",
+    "build:pc": "npm --workspace frontend/pc run build",
+    "build:mobile": "npm --workspace frontend/mobile run build",
+    "build:frontend": "npm --workspaces run build"
+  }
+}

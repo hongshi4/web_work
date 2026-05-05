@@ -1,0 +1,7 @@
+.m2/
+.npm-cache/
+backend/target/
+frontend/*/node_modules/
+frontend/*/dist/
+*.log
+backend/config/local-secrets.properties
